@@ -1,0 +1,16 @@
+{
+  "format_version": "1.8.0",
+  "render_controllers": {
+    "controller.render.little_dino_hood": {
+      "geometry": "Geometry.default",
+      "materials": [
+        {
+          "*": "Material.default"
+        }
+      ],
+      "textures": [
+        "(math.abs(math.mod(query.life_time + 0.7, 5.8) - 2.15) < 0.12) ? Texture.blink : Texture.default"
+      ]
+    }
+  }
+}

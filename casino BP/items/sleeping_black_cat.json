@@ -1,0 +1,25 @@
+{
+    "format_version": "1.20.20",
+    "minecraft:item": {
+        "description": {
+            "identifier": "cosmetics:sleeping_black_cat",
+            "menu_category": {
+                "category": "equipment",
+                "group": "itemGroup.name.helmet"
+            }
+        },
+        "components": {
+            "minecraft:icon": {
+                "texture": "sleeping_black_cat"
+            },
+            "minecraft:wearable": {
+                "slot": "slot.armor.head"
+            },
+            "minecraft:max_stack_size": 1,
+            "minecraft:foil": false,
+            "minecraft:display_name": {
+                "value": "§l眠っている黒猫"
+            }
+        }
+    }
+}

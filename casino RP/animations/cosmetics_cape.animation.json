@@ -1,0 +1,22 @@
+{
+  "format_version": "1.8.0",
+  "animations": {
+    "animation.cosmetics.cape.back": {
+      "loop": true,
+      "bones": {
+        "cape": {
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            "math.lerp(0.0, -126.0, query.cape_flap_amount) - 6.0",
+            0,
+            0
+          ]
+        }
+      }
+    }
+  }
+}

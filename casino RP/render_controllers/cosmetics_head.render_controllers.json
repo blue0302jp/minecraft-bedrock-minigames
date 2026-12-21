@@ -1,0 +1,50 @@
+{
+    "format_version" : "1.8.0",
+    "render_controllers" : {
+        "controller.render.cosmetics_head" : {
+            "arrays": {
+              "textures": {
+                "array.skins": [
+                  "texture.default",
+                  "texture.angel_ring",
+                  "texture.gentleman_hat",
+                  "texture.crown",
+                  "texture.sleeping_black_cat",
+                  "texture.little_dino_hood"
+                ]
+              },
+              "geometries": {
+                "array.geo": [
+                  "geometry.default",
+                  "geometry.angel_ring",
+                  "geometry.gentleman_hat",
+                  "geometry.crown",
+                  "geometry.sleeping_black_cat",
+                  "geometry.little_dino_hood"
+                ]
+              }
+            },
+            "materials" : [
+              {
+                "persona" : "Material.default"
+              },
+              {
+                "cat*" : "Material.default"
+              },
+              {
+                "dino_*" : "Material.default"
+              }
+            ], 
+            "geometry" : "array.geo[query.property('cosmetics:head')]",
+            "textures" : [
+                "query.property('cosmetics:head') == 5 && (math.abs(math.mod(query.life_time + 0.7, 5.8) - 2.15) < 0.12) ? Texture.little_dino_hood_blink : array.skins[query.property('cosmetics:head')]"
+            ],
+            "is_hurt_color": {
+                "r": 0.0,
+                "g": 0.0,
+                "b": 0.0,
+                "a": 0.0
+            }
+        }
+    }
+}

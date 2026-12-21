@@ -1,0 +1,63 @@
+{
+    "resource_pack_name": "blaze_armor",
+    "texture_name": "atlas.items",
+    "texture_data": {
+        "mine_race:dash": {
+            "textures": "textures/items/dash"
+        },
+        "minerace:race_ender_dragon": {
+            "textures": "textures/blocks/dragon_egg"
+        },
+        "minerace:spiny_shell" : {
+            "textures": "textures/items/spiny_shell"
+        },
+        "minerace:red_shell" : {
+            "textures": "textures/items/red_shell"
+        },
+        "minerace:banana" : {
+            "textures": "textures/items/banana"
+        },
+        "minerace:mushroom" : {
+            "textures": "textures/blocks/mushroom_red"
+        },
+        "minerace:invincibility_totem" : {
+            "textures": "textures/items/totem"
+        },
+        "minerace:thunder": {
+            "textures": "textures/items/thunder"
+        },
+        "minerace:golden_mushroom": {
+            "textures": "textures/blocks/mushroom_brown"
+        },
+        "minerace:coin": {
+            "textures": "textures/items/coin"
+        },
+        "minerace:sonic_beam": {
+            "textures": "textures/items/sonic_beam"
+        },
+        "minerace:green_shell": {
+            "textures": "textures/items/green_shell"
+        },
+        "minerace:flash": {
+            "textures" : "textures/items/flash"
+        },
+        "minerace:web_bomb": {
+            "textures" : "textures/blocks/web"
+        },
+
+
+        "soccer:red_uniform": {
+            "textures": "textures/items/red_uniform"
+        },
+        "soccer:blue_uniform": {
+            "textures": "textures/items/blue_uniform"
+        },
+
+
+
+        //bomberman
+        "bomberman:bomb": {
+            "textures" : "textures/items/bomb"
+        }
+    }
+}

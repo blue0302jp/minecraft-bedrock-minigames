@@ -1,0 +1,35 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:attachable": {
+    "description": {
+      "identifier": "cosmetics:little_dino_hood",
+      "item": {
+        "cosmetics:little_dino_hood": "query.owner_identifier == 'minecraft:player' || query.owner_identifier == 'cosmetics:angelskinmodel' || query.owner_identifier == 'minecraft:armor_stand'"
+      },
+      "materials": {
+        "default": "entity_alphatest"
+      },
+      "textures": {
+        "default": "textures/cosmetics/head/little_dino_hood",
+        "blink": "textures/cosmetics/head/little_dino_hood_blink"
+      },
+      "geometry": {
+        "default": "geometry.little_dino_hood"
+      },
+      "scripts": {
+        "animate": [
+          "idle"
+        ],
+        "parent_setup": "variable.helmet_layer_visible = 0.0;"
+      },
+      "animations": {
+        "idle": "animation.little_dino_hood.idle"
+      },
+      "render_controllers": [
+        {
+          "controller.render.little_dino_hood": "!context.is_first_person && (!query.has_property('cosmetics:disguise') || query.property('cosmetics:disguise') != 'villager')"
+        }
+      ]
+    }
+  }
+}

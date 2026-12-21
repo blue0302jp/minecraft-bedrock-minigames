@@ -1,0 +1,65 @@
+{
+	"format_version": "1.12.0",
+	"minecraft:geometry": [
+		{
+			"description": {
+				"identifier": "geometry.item_box",
+				"texture_width": 128,
+				"texture_height": 64,
+				"visible_bounds_width": 3,
+				"visible_bounds_height": 3,
+				"visible_bounds_offset": [0, 1.5, 0]
+			},
+			"bones": [
+				{
+					"name": "outerglass",
+					"pivot": [0, 0, 0]
+				},
+				{
+					"name": "innerglass",
+					"parent": "outerglass",
+					"pivot": [0, 0, 0]
+				},
+				{
+					"name": "crystal",
+					"parent": "innerglass",
+					"pivot": [0, 0, 0],
+					"cubes": [
+						{
+							"origin": [-7.49568, -7.49568, -7.49568],
+							"size": [14.99136, 14.99136, 14.99136],
+							"uv": {
+								"north": {"uv": [80, 16], "uv_size": [16, 16]},
+								"east": {"uv": [64, 16], "uv_size": [16, 16]},
+								"south": {"uv": [112, 16], "uv_size": [16, 16]},
+								"west": {"uv": [96, 16], "uv_size": [16, 16]},
+								"up": {"uv": [80, 0], "uv_size": [16, 16]},
+								"down": {"uv": [96, 16], "uv_size": [16, -16]}
+							}
+						}
+					]
+				},
+				{
+					"name": "base",
+					"pivot": [0, 0, 0],
+					"cubes": [
+						{
+							"origin": [-12, -16, -12],
+							"size": [24, 8, 24],
+							"pivot": [0, 0, 0],
+							"rotation": [180, 0, 0],
+							"uv": {
+								"north": {"uv": [24, 56], "uv_size": [24, 8]},
+								"east": {"uv": [0, 56], "uv_size": [24, 8]},
+								"south": {"uv": [72, 56], "uv_size": [24, 8]},
+								"west": {"uv": [48, 56], "uv_size": [24, 8]},
+								"up": {"uv": [24, 32], "uv_size": [24, 24]},
+								"down": {"uv": [48, 56], "uv_size": [24, -24]}
+							}
+						}
+					]
+				}
+			]
+		}
+	]
+}

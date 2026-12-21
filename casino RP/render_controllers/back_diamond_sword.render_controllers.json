@@ -1,0 +1,60 @@
+{
+  "format_version": "1.8.0",
+  "render_controllers": {
+    "controller.render.back_diamond_sword": {
+      "geometry": "Geometry.back_diamond_sword",
+      "materials": [
+        {
+          "*": "Material.default"
+        }
+      ],
+      "textures": [
+        "Texture.back_sword_vanilla"
+      ]
+    },
+    "controller.render.back_diamond_sword_belt": {
+      "geometry": "Geometry.back_diamond_sword_belt",
+      "materials": [
+        {
+          "*": "Material.default"
+        }
+      ],
+      "textures": [
+        "Texture.back_sword_belt"
+      ]
+    },
+    "controller.render.back_diamond_sword_shine": {
+      "arrays": {
+        "textures": {
+          "Array.back_sword_glint_frames": [
+            "Texture.back_sword_glint_frame_00",
+            "Texture.back_sword_glint_frame_01",
+            "Texture.back_sword_glint_frame_02",
+            "Texture.back_sword_glint_frame_03",
+            "Texture.back_sword_glint_frame_04",
+            "Texture.back_sword_glint_frame_05",
+            "Texture.back_sword_glint_frame_06",
+            "Texture.back_sword_glint_frame_07",
+            "Texture.back_sword_glint_frame_08",
+            "Texture.back_sword_glint_frame_09",
+            "Texture.back_sword_glint_frame_10",
+            "Texture.back_sword_glint_frame_11",
+            "Texture.back_sword_glint_frame_12",
+            "Texture.back_sword_glint_frame_13",
+            "Texture.back_sword_glint_frame_14",
+            "Texture.back_sword_glint_frame_15"
+          ]
+        }
+      },
+      "geometry": "Geometry.back_diamond_sword_shine",
+      "materials": [
+        {
+          "*": "Material.back_sword_shine"
+        }
+      ],
+      "textures": [
+        "Array.back_sword_glint_frames[math.mod(math.floor(query.life_time * 11), 16)]"
+      ]
+    }
+  }
+}

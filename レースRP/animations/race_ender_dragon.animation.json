@@ -1,0 +1,101 @@
+{
+  "format_version": "1.8.0",
+  "animations": {
+    "animation.race_ender_dragon.fly": {
+      "loop": true,
+      "bones": {
+        "left_wing": {
+          "rotation": [
+            0,
+            0,
+            "-9.0 - 27.0 * math.sin(query.anim_time * 540.0)"
+          ]
+        },
+        "right_wing": {
+          "rotation": [
+            0,
+            0,
+            "9.0 + 27.0 * math.sin(query.anim_time * 540.0)"
+          ]
+        },
+        "left_wingtip": {
+          "rotation": [
+            0,
+            0,
+            "-10.0 * math.sin(query.anim_time * 540.0 - 65.0)"
+          ]
+        },
+        "right_wingtip": {
+          "rotation": [
+            0,
+            0,
+            "10.0 * math.sin(query.anim_time * 540.0 - 65.0)"
+          ]
+        },
+        "jaw": {
+          "rotation": [
+            "5.0 + 3.0 * math.sin(query.anim_time * 360.0)",
+            0,
+            0
+          ]
+        },
+        "rearleg": {
+          "rotation": [
+            35,
+            0,
+            0
+          ]
+        },
+        "rearleg1": {
+          "rotation": [
+            35,
+            0,
+            0
+          ]
+        },
+        "frontleg": {
+          "rotation": [
+            26,
+            0,
+            0
+          ]
+        },
+        "frontleg1": {
+          "rotation": [
+            26,
+            0,
+            0
+          ]
+        },
+        "tail_1": {
+          "rotation": [
+            0,
+            "5.0 * math.sin(query.anim_time * 400.0 - 28.0)",
+            0
+          ]
+        },
+        "tail_2": {
+          "rotation": [
+            0,
+            "5.0 * math.sin(query.anim_time * 400.0 - 56.0)",
+            0
+          ]
+        },
+        "tail_3": {
+          "rotation": [
+            0,
+            "5.0 * math.sin(query.anim_time * 400.0 - 84.0)",
+            0
+          ]
+        },
+        "tail_4": {
+          "rotation": [
+            0,
+            "5.0 * math.sin(query.anim_time * 400.0 - 112.0)",
+            0
+          ]
+        }
+      }
+    }
+  }
+}

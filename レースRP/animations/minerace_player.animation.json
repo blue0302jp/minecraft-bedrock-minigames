@@ -1,0 +1,136 @@
+{
+  "format_version": "1.8.0",
+  "animations": {
+    "animation.minerace.player.slip_full_body": {
+      "animation_length": 1,
+      "loop": false,
+      "override_previous_animation": true,
+      "bones": {
+        "root": {
+          "rotation": [
+            0,
+            "query.anim_time * 360",
+            0
+          ]
+        },
+        "head": {
+          "rotation": [
+            0,
+            0,
+            0
+          ]
+        },
+        "waist": {
+          "rotation": [
+            0,
+            0,
+            0
+          ]
+        },
+        "body": {
+          "rotation": [
+            0,
+            0,
+            0
+          ]
+        },
+        "leftArm": {
+          "rotation": [
+            0,
+            0,
+            0
+          ]
+        },
+        "rightArm": {
+          "rotation": [
+            0,
+            0,
+            0
+          ]
+        },
+        "leftLeg": {
+          "rotation": [
+            0,
+            0,
+            0
+          ]
+        },
+        "rightLeg": {
+          "rotation": [
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    "animation.minerace.player.stun_full_body": {
+      "animation_length": 1,
+      "loop": false,
+      "override_previous_animation": true,
+      "bones": {
+        "root": {
+          "rotation": [
+            "query.anim_time * 360",
+            0,
+            0
+          ],
+          "position": [
+            0,
+            "16 * (1 - math.cos(query.anim_time * 360))",
+            "16 * math.sin(query.anim_time * 360)"
+          ]
+        },
+        "head": {
+          "rotation": [
+            0,
+            0,
+            0
+          ]
+        },
+        "waist": {
+          "rotation": [
+            0,
+            0,
+            0
+          ]
+        },
+        "body": {
+          "rotation": [
+            0,
+            0,
+            0
+          ]
+        },
+        "leftArm": {
+          "rotation": [
+            0,
+            0,
+            0
+          ]
+        },
+        "rightArm": {
+          "rotation": [
+            0,
+            0,
+            0
+          ]
+        },
+        "leftLeg": {
+          "rotation": [
+            0,
+            0,
+            0
+          ]
+        },
+        "rightLeg": {
+          "rotation": [
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,29 @@
+
+{
+    "format_version": "1.8.0",
+    "render_controllers": {
+        "controller.render.villager_player.base": {
+            "geometry": "Geometry.villager",
+            "materials": [
+                {
+                    "*": "Material.villager"
+                }
+            ],
+            "textures": [
+                "Texture.villager_base"
+            ]
+        },
+        "controller.render.villager_player.clothes": {
+            "geometry": "Geometry.villager",
+            "materials": [
+                {
+                    "*": "Material.villager"
+                }
+            ],
+            "textures": [
+                "Texture.villager_plains",
+                "Texture.villager_unskilled"
+            ]
+        }
+    }
+}

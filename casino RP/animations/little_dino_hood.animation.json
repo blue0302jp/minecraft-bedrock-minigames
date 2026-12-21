@@ -1,0 +1,17 @@
+{
+  "format_version": "1.8.0",
+  "animations": {
+    "animation.little_dino_hood.idle": {
+      "loop": true,
+      "bones": {
+        "dino_jaw": {
+          "rotation": [
+            "math.sin(query.anim_time * 110.0) * 1.1",
+            0,
+            0
+          ]
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:attachable": {
+    "description": {
+      "identifier": "cosmetics:back_diamond_sword",
+      "item": {
+        "cosmetics:back_diamond_sword": "query.owner_identifier == 'minecraft:player' || query.owner_identifier == 'cosmetics:angelskinmodel' || query.owner_identifier == 'minecraft:armor_stand'"
+      },
+      "materials": {
+        "default": "entity_alphatest",
+        "back_sword_shine": "entity_alphablend"
+      },
+      "textures": {
+        "back_sword_vanilla": "textures/items/diamond_sword",
+        "back_sword_belt": "textures/cosmetics/body/back_diamond_sword_belt",
+        "back_sword_glint_frame_00": "textures/cosmetics/body/back_diamond_sword_glint/frame_00",
+        "back_sword_glint_frame_01": "textures/cosmetics/body/back_diamond_sword_glint/frame_01",
+        "back_sword_glint_frame_02": "textures/cosmetics/body/back_diamond_sword_glint/frame_02",
+        "back_sword_glint_frame_03": "textures/cosmetics/body/back_diamond_sword_glint/frame_03",
+        "back_sword_glint_frame_04": "textures/cosmetics/body/back_diamond_sword_glint/frame_04",
+        "back_sword_glint_frame_05": "textures/cosmetics/body/back_diamond_sword_glint/frame_05",
+        "back_sword_glint_frame_06": "textures/cosmetics/body/back_diamond_sword_glint/frame_06",
+        "back_sword_glint_frame_07": "textures/cosmetics/body/back_diamond_sword_glint/frame_07",
+        "back_sword_glint_frame_08": "textures/cosmetics/body/back_diamond_sword_glint/frame_08",
+        "back_sword_glint_frame_09": "textures/cosmetics/body/back_diamond_sword_glint/frame_09",
+        "back_sword_glint_frame_10": "textures/cosmetics/body/back_diamond_sword_glint/frame_10",
+        "back_sword_glint_frame_11": "textures/cosmetics/body/back_diamond_sword_glint/frame_11",
+        "back_sword_glint_frame_12": "textures/cosmetics/body/back_diamond_sword_glint/frame_12",
+        "back_sword_glint_frame_13": "textures/cosmetics/body/back_diamond_sword_glint/frame_13",
+        "back_sword_glint_frame_14": "textures/cosmetics/body/back_diamond_sword_glint/frame_14",
+        "back_sword_glint_frame_15": "textures/cosmetics/body/back_diamond_sword_glint/frame_15"
+      },
+      "geometry": {
+        "back_diamond_sword": "geometry.back_diamond_sword",
+        "back_diamond_sword_belt": "geometry.back_diamond_sword_belt",
+        "back_diamond_sword_shine": "geometry.back_diamond_sword_shine"
+      },
+      "scripts": {
+        "parent_setup": "variable.chest_layer_visible = 0.0;"
+      },
+      "render_controllers": [
+        {
+          "controller.render.back_diamond_sword_belt": "!context.is_first_person && (!query.has_property('cosmetics:disguise') || query.property('cosmetics:disguise') != 'villager')"
+        },
+        {
+          "controller.render.back_diamond_sword": "!context.is_first_person && (!query.has_property('cosmetics:disguise') || query.property('cosmetics:disguise') != 'villager')"
+        },
+        {
+          "controller.render.back_diamond_sword_shine": "!context.is_first_person && (!query.has_property('cosmetics:disguise') || query.property('cosmetics:disguise') != 'villager')"
+        }
+      ]
+    }
+  }
+}

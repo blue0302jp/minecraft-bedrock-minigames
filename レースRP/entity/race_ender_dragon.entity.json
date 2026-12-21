@@ -1,0 +1,30 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "minerace:race_ender_dragon",
+      "materials": {
+        "default": "entity_alphatest"
+      },
+      "textures": {
+        "default": "textures/entity/dragon/dragon"
+      },
+      "geometry": {
+        "default": "geometry.race_ender_dragon"
+      },
+      "animations": {
+        "fly": "animation.race_ender_dragon.fly",
+        "look_at_target_default": "animation.humanoid.look_at_target.default"
+      },
+      "scripts": {
+        "animate": [
+          "look_at_target_default",
+          "fly"
+        ]
+      },
+      "render_controllers": [
+        "controller.render.mini_ender_dragon_default"
+      ]
+    }
+  }
+}
