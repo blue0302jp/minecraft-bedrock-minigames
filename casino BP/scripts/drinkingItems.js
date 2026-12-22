@@ -1,3 +1,4 @@
+#未完成
 import { system, world, ItemStack} from '@minecraft/server';
 
 const prices = [50, 100, 500, 1000, 5000, 10000, 50000];
